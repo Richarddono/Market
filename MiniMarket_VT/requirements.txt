@@ -1,0 +1,15 @@
+# Dependencias reales de MiniMarket V&T (revisadas contra el código,
+# no solo copiadas de una lista anterior).
+customtkinter>=5.2.0
+matplotlib>=3.7
+openpyxl>=3.1
+Pillow>=10.0
+
+# Solo se usan en Windows (impresión térmica / apertura de cajón).
+# pip las ignora automáticamente en otros sistemas gracias al filtro de la derecha.
+pywin32>=306 ; sys_platform == 'win32'
+pyserial>=3.5 ; sys_platform == 'win32'
+
+# Necesario solo para generar el instalador (build_installer.bat), no
+# para usar la app día a día.
+pyinstaller>=6.3

@@ -1,0 +1,23 @@
+===================================================
+  CÓMO INSTALAR EL ACCESO DIRECTO EN EL ESCRITORIO
+===================================================
+
+1. Copia los archivos "iniciar.vbs" y "minimarket.ico"
+   dentro de tu carpeta C:\MiniMarket_VT\
+
+2. Haz clic derecho sobre "iniciar.vbs"
+   → Enviar a → Escritorio (crear acceso directo)
+
+3. En el escritorio, haz clic derecho sobre el acceso
+   directo recién creado → Propiedades
+
+4. Haz clic en "Cambiar icono..."
+
+5. Haz clic en "Examinar..." y selecciona el archivo:
+   C:\MiniMarket_VT\minimarket.ico
+
+6. Acepta todo. ¡Listo!
+
+Al hacer doble clic en el icono del escritorio,
+la app abre directamente sin mostrar ninguna terminal.
+===================================================

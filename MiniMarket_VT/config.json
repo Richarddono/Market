@@ -1,0 +1,18 @@
+{
+  "nombre_negocio": "MINIMARKET V&T",
+  "direccion": "Villa Parque San Martin, Rosa Marin Salas #2168, Rengo",
+  "telefono": "",
+  "rut": "",
+  "mensaje_pie": "Gracias por su compra!\nVuelva pronto!",
+  "metodo_cajon": "impresora",
+  "puerto_serial": "COM1",
+  "respaldo_auto_minutos": 20,
+  "respaldos_a_conservar": 30,
+  "atajos": {
+    "+": "cobrar_efectivo",
+    "'": "abrir_cajon",
+    "{": "metodo_debito",
+    "}": "metodo_credito",
+    "¿": "vaciar_carrito"
+  }
+}
